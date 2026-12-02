@@ -16,7 +16,7 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-11-27T11:33:56Z",
-            "open_issues": 203,
+            "open_issues": 205,
             "owner": "Kapeli",
             "repo": "Dash-User-Contributions",
             "stars": 2060,
@@ -42,11 +42,11 @@
             "id": 87712244,
             "language": "Xmake",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T00:11:02Z",
-            "open_issues": 372,
+            "last_commit": "2026-12-02T10:07:01Z",
+            "open_issues": 371,
             "owner": "xmake-io",
             "repo": "xmake-repo",
-            "stars": 944,
+            "stars": 945,
             "topics": [
               "build",
               "cross-platform",
@@ -270,11 +270,11 @@
             "id": 14812739,
             "language": "C",
             "license": "MIT",
-            "last_commit": "2026-11-25T04:30:04Z",
-            "open_issues": 293,
+            "last_commit": "2026-12-01T22:00:58Z",
+            "open_issues": 280,
             "owner": "libuv",
             "repo": "libuv",
-            "stars": 27361,
+            "stars": 27362,
             "topics": [
               "asynchronous",
               "deep-io",
@@ -304,7 +304,7 @@
             "open_issues": 37,
             "owner": "tboox",
             "repo": "tbox",
-            "stars": 5129,
+            "stars": 5130,
             "topics": [
               "algorithm",
               "container",
@@ -338,7 +338,7 @@
             "open_issues": 54,
             "owner": "maximegmd",
             "repo": "CyberEngineTweaks",
-            "stars": 4859,
+            "stars": 4860,
             "topics": [
               "cyberpunk",
               "cyberpunk2077"
@@ -390,7 +390,7 @@
             "open_issues": 5,
             "owner": "fasiondog",
             "repo": "hikyuu",
-            "stars": 3799,
+            "stars": 3804,
             "topics": [
               "algorithms-trading",
               "backtesting",
@@ -421,7 +421,7 @@
             "open_issues": 41,
             "owner": "acl-dev",
             "repo": "acl",
-            "stars": 3107,
+            "stars": 3106,
             "topics": [
               "coroutine",
               "cplusplus",
@@ -459,7 +459,7 @@
             "open_issues": 4,
             "owner": "zhlynn",
             "repo": "zsign",
-            "stars": 1975,
+            "stars": 1977,
             "topics": []
           },
           "first_seen": "2026-08-28T23:08:13.505Z"
@@ -618,7 +618,7 @@
             "id": 99512138,
             "language": "C++",
             "license": "LGPL-3.0",
-            "last_commit": "2026-11-30T10:12:49Z",
+            "last_commit": "2026-12-01T11:52:28Z",
             "open_issues": 0,
             "owner": "zxlxz",
             "repo": "sfc",
@@ -643,7 +643,7 @@
             "id": 99512138,
             "language": "C++",
             "license": "LGPL-3.0",
-            "last_commit": "2026-11-30T10:12:49Z",
+            "last_commit": "2026-12-01T11:52:28Z",
             "open_issues": 0,
             "owner": "zxlxz",
             "repo": "sfc",
@@ -1769,11 +1769,11 @@
             "id": 87712244,
             "language": "Xmake",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T00:11:02Z",
-            "open_issues": 372,
+            "last_commit": "2026-12-02T10:07:01Z",
+            "open_issues": 371,
             "owner": "xmake-io",
             "repo": "xmake-repo",
-            "stars": 944,
+            "stars": 945,
             "topics": [
               "build",
               "cross-platform",
@@ -1815,7 +1815,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:02:28.457Z",
+    "last_updated": "2026-12-02T11:55:16.952Z",
     "original_repository_info": {
       "archived": false,
       "description": "💕 A curated list of awesome XMake projects, plugins, examples and others",
